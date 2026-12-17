@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Sentinela URL: classificação inteligente de endereços suspeitos com Machine Learning.">
+
+    <title>Sentinela URL | Segurança Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div class="container">
+
+            <div class="logo">
+                <span class="icone-logo">🛡️</span>
+                <h1>Sentinela URL</h1>
+            </div>
+
+            <span class="status-sistema">
+                Proteção inteligente
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="apresentacao">
+
+            <div class="container">
+
+                <span class="etiqueta">
+                    INTELIGÊNCIA ARTIFICIAL E SEGURANÇA DIGITAL
+                </span>
+
+                <h2>
+                    Seu link merece uma análise antes de um clique.
+                </h2>
+
+                <p>
+                    Utilize inteligência artificial para analisar
+                    características de endereços eletrônicos e
+                    identificar possíveis tentativas de phishing.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="area-analise">
+
+            <div class="container">
+
+                <div class="card-analise">
+
+                    <h2>Analisar endereço eletrônico</h2>
+
+                    <p>
+                        Cole abaixo o endereço que deseja analisar.
+                    </p>
+
+                    <form id="form-analise">
+
+                        <label for="url">
+                            Endereço do site
+                        </label>
+
+                        <input
+                            type="url"
+                            id="url"
+                            name="url"
+                            placeholder="https://exemplo.com.br"
+                            maxlength="2048"
+                            required
+                        >
+
+                        <button type="submit" id="botao-analisar">
+                            Analisar endereço
+                        </button>
+
+                    </form>
+
+                    <div
+                        id="resultado"
+                        class="resultado"
+                        hidden
+                        aria-live="polite"
+                    ></div>
+
+                    <p class="aviso">
+                        A análise utiliza características estruturais
+                        da URL. O sistema não acessa o site informado.
+                        Uma classificação como legítima não garante
+                        que o endereço seja seguro.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="rodape">
+
+        <div class="container">
+
+            <p>
+                Sentinela URL — Projeto acadêmico de Engenharia
+                de Software.
+            </p>
+
+            <p>
+                Classificação inteligente de URLs com Machine Learning.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
